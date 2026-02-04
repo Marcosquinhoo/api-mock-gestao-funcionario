@@ -1,0 +1,68 @@
+{
+  "departamentos": [
+    {
+      "id": 1,
+      "nome": "Tecnologia",
+      "emailCorporativo": "tecnologia@empresa.com",
+      "descricao": "Responsável por sistemas e infraestrutura"
+    }
+  ],
+  "projetos": [
+    {
+      "id": 1,
+      "nome": "Projeto Atlas",
+      "dataInicio": "2024-02-09",
+      "dataFim": null,
+      "descricao": "Iniciativa Atlas para evolução de produtos e serviços"
+    }
+  ],
+  "empregados": [
+    {
+      "id": 1,
+      "nome": "Ana Lima",
+      "email": "ana.lima@empresa.com",
+      "departamentoId": 3,
+      "matricula": "EMP0001",
+      "dataNascimento": "1977-10-03"
+    },
+    {
+      "nome": "Marcos Júnior",
+      "email": "marcos.junior@empresa.com",
+      "departamentoId": 1,
+      "matricula": "EMP0002",
+      "dataNascimento": "1990-10-03",
+      "id": 2
+    }
+  ],
+  "squads": [
+    {
+      "id": 1,
+      "nomeSquad": "Squad Backend 1",
+      "projetoId": 2,
+      "funcao": "Backend",
+      "descricao": "Equipe focada em backend",
+      "listaDeFuncionarios": [
+        1,
+        4,
+        6,
+        7,
+        13,
+        14
+      ]
+    }
+  ],
+  "tarefas": [
+    {
+      "id": 1,
+      "titulo": "Escrever testes #1",
+      "descricao": "Escrever testes #1 no escopo da Squad Discovery 9",
+      "funcionarioResponsavel": {
+        "empregadoId": 3,
+        "squadId": 9
+      },
+      "empregadoId": 3,
+      "squadId": 9,
+      "projetoId": 14
+    }
+  ]
+}
